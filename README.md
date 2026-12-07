@@ -13,7 +13,7 @@ accessible sous le nom `chromium`, définir `CHROMIUM_PATH` avec le chemin
 de l’exécutable. Utiliser une version récente de Chromium qui prend en
 charge les zones de marge CSS de `@page` (Chromium 131 ou ultérieur).
 
-Le logo UPVD–IUT est repris du PDF du cours. Cette variante figure dans la
+Le logo UPVD–IUT est fourni au format JPG. Cette variante figure dans la
 [charte graphique officielle de l’UPVD](https://www.univ-perp.fr/decouvrir-lupvd/kit-de-communication/charte-graphique-logos).
 
 Le PDF livré a été composé à partir du texte HTML avec Cairo, car Chromium

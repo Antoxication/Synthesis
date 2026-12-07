@@ -35,7 +35,7 @@ if (process.argv.includes('--watch')) {
   let pending = exportPdf().catch(console.error);
 
   watch(directory, (_, filename) => {
-    if (!['Synthesis.html', 'Synthesis.css', 'Logo_UPVD-IUT.png'].includes(filename)) return;
+    if (!['Synthesis.html', 'Synthesis.css', 'Logo_IUT-Web-Hoiz-Couleurs.jpg'].includes(filename)) return;
     clearTimeout(timer);
     timer = setTimeout(() => {
       pending = pending.then(exportPdf).catch(console.error);

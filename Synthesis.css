@@ -63,7 +63,7 @@ p {
 	@top-right {
 		content: "";
 		width: 45mm;
-		background: url("Logo_UPVD-IUT.png") right center / contain no-repeat;
+		background: url("Logo_IUT-Web-Hoiz-Couleurs.jpg") right center / contain no-repeat;
 	}
 
 	@bottom-left {
