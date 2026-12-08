@@ -61,13 +61,15 @@ p {
 	}
 
 	@top-right {
-		content: "";
-		width: 45mm;
-		background: url("Logo_IUT-Web-Hoiz-Couleurs.jpg") right center / contain no-repeat;
+		content: "2026-2027";
+		width: 55mm;
+		text-align: right;
+		print-color-adjust: exact;
+		background: url("Logo_IUT-Web-Hoiz-Couleurs.jpg") left center / 34mm auto no-repeat;
 	}
 
 	@bottom-left {
-		content: "2026-2027";
+		content: var(--generation-date, "");
 	}
 
 	@bottom-center {
