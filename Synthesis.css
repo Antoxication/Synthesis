@@ -69,7 +69,8 @@ p {
 	}
 
 	@bottom-left {
-		content: var(--generation-date, "");
+		content: "__DATE_DE_GENERATION__";
+		text-align: left;
 	}
 
 	@bottom-center {

@@ -30,7 +30,7 @@ async function exportPdf() {
     const generationDate = dateFormat.format(new Date());
     const printStyles = css
       .replace(`url("${logoName}")`, `url("data:image/jpeg;base64,${jpeg.toString('base64')}")`)
-      .replace('var(--generation-date, "")', JSON.stringify(generationDate));
+      .replace('"__DATE_DE_GENERATION__"', JSON.stringify(generationDate));
     await writeFile(join(staging, 'Synthesis.css'), printStyles);
     await writeFile(printSource, html);
     const chromium = run(browser, [

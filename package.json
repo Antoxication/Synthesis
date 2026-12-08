@@ -5,6 +5,6 @@
   "type": "module",
   "scripts": {
     "build": "node watch-export.js",
-    "watch": "node watch-export.js --watch"
+    "watch": "node --watch --watch-preserve-output watch-export.js --watch"
   }
 }
